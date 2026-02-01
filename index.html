@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meow</title>
+
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background-color: #680202; 
+      overflow: hidden;
+    }
+
+    
+    .gif-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 50%;
+      height: 100%;
+      background-image: url("hello.gif"); 
+      background-size: cover;
+      background-position: center;
+      opacity: 0.25;
+      z-index: 1;
+    }
+
+    
+    .content-box {
+      position: relative;
+      z-index: 2;
+      width: 85%;
+      max-width: 400px;
+      margin: auto;
+      
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.9);
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .content-box h1 {
+      font-size: 1.6rem;
+      color: #800000;
+      margin-bottom: 10px;
+    }
+
+    .content-box p {
+      font-size: 2rem;
+      color: #333;
+    }
+
+    
+    .tap-overlay {
+      position: fixed;
+      z-index: 3;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.2rem;
+      text-align: center;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  
+  <div class="gif-bg"></div>
+
+  
+  <div class="content-box">
+    <h1>To my one and only... ❤️</h1>
+    <p>
+      <br>عزیزِ من، تو روحِ من است
+<br>عزیزِ من، تو جانِ من است
+
+
+<br><br>فدائے چشمِ تو شدم جہانِ من
+<br>فدائے صدائے تو شدم گلِ من
+
+<br><br>بے تو نفس ندارم، نہ صبح نہ شام
+<br>ہر دھڑکنِ دل میں نامِ تو، جانِ من
+    </p>
+    <p2><em>
+        <br><br>My beloved, you are my soul,<br>
+My beloved, you are my life.<br><br>
+
+I am in love with your eyes, my whole world,<br>
+I am in love with your voice, my flower.<br><br>
+
+Without you, I have no breath—neither morning nor night,<br>
+Every heartbeat of mine speaks only your name, my love.<br>
+    </em></p2>
+  </div>
+
+  <!-- Music -->
+  <audio id="bgMusic" loop>
+    <source src="meow.mp3" type="audio/mpeg"> 
+  </audio>
+
+  
+  <div class="tap-overlay" id="tapToPlay">
+    Tap anywhere to start the music
+  </div>
+
+  <script>
+    const overlay = document.getElementById("tapToPlay");
+    const music = document.getElementById("bgMusic");
+
+    overlay.addEventListener("click", () => {
+      music.play();
+      overlay.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>
